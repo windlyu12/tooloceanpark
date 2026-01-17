@@ -1,0 +1,817 @@
+/**
+ * ============================================================================
+ * NEWHOMES OCEAN PARK DASHBOARD - GLOBAL STYLES
+ * ============================================================================
+ * 
+ * CSS Variables + Base Styles + Component Styles + Utilities
+ * 
+ * @version 2.0
+ * @updated 2026-01-17
+ */
+
+/* ============================================================================
+   TAILWIND DIRECTIVES
+   ============================================================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   FONTS
+   ============================================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ============================================================================
+   CSS VARIABLES - LIGHT MODE
+   ============================================================================ */
+
+@layer base {
+  :root {
+    /* ----- Font ----- */
+    --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* ----- Brand Colors ----- */
+    --brand-primary: 115 38% 25%;       /* #2D5A27 */
+    --brand-primary-light: 115 35% 35%; /* #3D7A37 */
+    --brand-primary-dark: 115 45% 19%;  /* #1D4A17 */
+    --brand-accent: 42 63% 56%;         /* #D4A84B */
+
+    /* ----- shadcn/ui Variables ----- */
+    --background: 60 10% 98%;           /* #FAFAF8 */
+    --foreground: 222 47% 11%;          /* #111827 */
+
+    --card: 0 0% 100%;                  /* #FFFFFF */
+    --card-foreground: 222 47% 11%;     /* #111827 */
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 115 38% 25%;             /* #2D5A27 - Brand green */
+    --primary-foreground: 0 0% 100%;    /* #FFFFFF */
+
+    --secondary: 220 14% 96%;           /* #F4F4F5 */
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;     /* #6B7280 */
+
+    --accent: 42 63% 56%;               /* #D4A84B - Gold */
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;           /* #EF4444 */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;              /* #E5E7EB */
+    --input: 220 13% 91%;
+    --ring: 115 38% 25%;                /* Brand green */
+
+    /* ----- Sidebar ----- */
+    --sidebar: 0 0% 100%;
+    --sidebar-foreground: 220 9% 46%;
+    --sidebar-hover: 220 14% 96%;
+    --sidebar-active: 115 38% 25%;      /* Brand green */
+    --sidebar-active-foreground: 0 0% 100%;
+    --sidebar-border: 220 13% 91%;
+
+    /* ----- Section Colors (HSL) ----- */
+    --section-marketing: 217 91% 60%;   /* #3B82F6 */
+    --section-marketing-bg: 214 100% 97%;
+    --section-sales: 142 71% 45%;       /* #22C55E */
+    --section-sales-bg: 138 76% 97%;
+    --section-operations: 25 95% 53%;   /* #F97316 */
+    --section-operations-bg: 33 100% 96%;
+    --section-management: 271 91% 65%;  /* #A855F7 */
+    --section-management-bg: 270 100% 98%;
+    --section-resources: 189 94% 43%;   /* #06B6D4 */
+    --section-resources-bg: 183 100% 96%;
+    --section-tracking: 330 81% 60%;    /* #EC4899 */
+    --section-tracking-bg: 327 73% 97%;
+
+    /* ----- Status Colors ----- */
+    --success: 160 84% 39%;             /* #10B981 */
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;              /* #F59E0B */
+    --warning-foreground: 0 0% 100%;
+    --danger: 0 84% 60%;                /* #EF4444 */
+    --danger-foreground: 0 0% 100%;
+    --info: 217 91% 60%;                /* #3B82F6 */
+    --info-foreground: 0 0% 100%;
+
+    /* ----- Priority Colors ----- */
+    --priority-high: 0 84% 60%;
+    --priority-high-bg: 0 86% 97%;
+    --priority-medium: 38 92% 50%;
+    --priority-medium-bg: 48 96% 89%;
+    --priority-low: 220 9% 46%;
+    --priority-low-bg: 220 14% 96%;
+
+    /* ----- Border Radius ----- */
+    --radius: 0.5rem;
+
+    /* ----- Layout ----- */
+    --sidebar-width: 240px;
+    --sidebar-collapsed-width: 64px;
+    --header-height: 56px;
+  }
+
+  /* ==========================================================================
+     CSS VARIABLES - DARK MODE
+     ========================================================================== */
+
+  .dark {
+    --background: 224 71% 4%;           /* #030712 */
+    --foreground: 213 31% 91%;          /* #E5E7EB */
+
+    --card: 222 47% 11%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 115 38% 40%;             /* Lighter for dark mode */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 215 28% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 42 63% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 28% 17%;
+    --input: 215 28% 17%;
+    --ring: 115 38% 40%;
+
+    --sidebar: 222 47% 8%;
+    --sidebar-foreground: 215 20% 65%;
+    --sidebar-hover: 215 28% 17%;
+    --sidebar-active: 115 38% 40%;
+    --sidebar-active-foreground: 0 0% 100%;
+    --sidebar-border: 215 28% 17%;
+  }
+}
+
+/* ============================================================================
+   BASE STYLES
+   ============================================================================ */
+
+@layer base {
+  /* ----- HTML & Body ----- */
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  /* ----- Typography ----- */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight text-foreground;
+  }
+
+  h1 { @apply text-3xl md:text-4xl; }
+  h2 { @apply text-2xl md:text-3xl; }
+  h3 { @apply text-xl md:text-2xl; }
+  h4 { @apply text-lg md:text-xl; }
+  h5 { @apply text-base md:text-lg font-medium; }
+  h6 { @apply text-sm md:text-base font-medium; }
+
+  p {
+    @apply leading-relaxed;
+  }
+
+  /* ----- Links ----- */
+  a {
+    @apply transition-colors duration-200;
+  }
+
+  /* ----- Selection ----- */
+  ::selection {
+    @apply bg-primary/20 text-primary;
+  }
+
+  /* ----- Focus ----- */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  /* ----- Scrollbar ----- */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 3px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: hsl(var(--muted-foreground) / 0.5);
+  }
+
+  /* ----- Code ----- */
+  code {
+    font-family: var(--font-mono);
+    @apply text-sm bg-muted px-1.5 py-0.5 rounded;
+  }
+
+  pre {
+    font-family: var(--font-mono);
+    @apply text-sm bg-muted p-4 rounded-lg overflow-x-auto;
+  }
+
+  pre code {
+    @apply bg-transparent p-0;
+  }
+
+  /* ----- Tables ----- */
+  table {
+    @apply w-full border-collapse;
+  }
+
+  th {
+    @apply text-left font-semibold p-3 bg-muted border-b border-border text-sm;
+  }
+
+  td {
+    @apply p-3 border-b border-border text-sm;
+  }
+
+  /* ----- HR ----- */
+  hr {
+    @apply border-border;
+  }
+}
+
+/* ============================================================================
+   COMPONENT STYLES
+   ============================================================================ */
+
+@layer components {
+  /* -------------------------------------------------------------------------
+     CARD
+     ------------------------------------------------------------------------- */
+  .card {
+    @apply bg-card text-card-foreground rounded-lg border border-border;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.04);
+  }
+
+  .card-hover {
+    @apply transition-all duration-200;
+  }
+
+  .card-hover:hover {
+    @apply border-primary/50;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08);
+  }
+
+  /* -------------------------------------------------------------------------
+     STATS CARD
+     ------------------------------------------------------------------------- */
+  .stats-card {
+    @apply card p-5 min-w-[180px];
+  }
+
+  .stats-card-icon {
+    @apply w-10 h-10 rounded-lg flex items-center justify-center text-lg mb-3;
+  }
+
+  .stats-card-value {
+    @apply text-3xl font-bold text-foreground;
+  }
+
+  .stats-card-label {
+    @apply text-sm text-muted-foreground mt-1;
+  }
+
+  .stats-card-trend {
+    @apply text-xs mt-2 flex items-center gap-1;
+  }
+
+  .stats-card-trend.positive {
+    @apply text-status-success;
+  }
+
+  .stats-card-trend.negative {
+    @apply text-status-danger;
+  }
+
+  /* -------------------------------------------------------------------------
+     PROGRESS BAR
+     ------------------------------------------------------------------------- */
+  .progress-bar {
+    @apply h-2 bg-muted rounded-full overflow-hidden;
+  }
+
+  .progress-bar-fill {
+    @apply h-full rounded-full transition-all duration-500 ease-out;
+  }
+
+  .progress-bar-sm { @apply h-1.5; }
+  .progress-bar-lg { @apply h-3; }
+
+  /* Section-specific progress colors */
+  .progress-marketing { @apply bg-section-marketing-DEFAULT; }
+  .progress-sales { @apply bg-section-sales-DEFAULT; }
+  .progress-operations { @apply bg-section-operations-DEFAULT; }
+  .progress-management { @apply bg-section-management-DEFAULT; }
+  .progress-resources { @apply bg-section-resources-DEFAULT; }
+  .progress-tracking { @apply bg-section-tracking-DEFAULT; }
+
+  /* -------------------------------------------------------------------------
+     PRIORITY BADGE
+     ------------------------------------------------------------------------- */
+  .priority-badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+  }
+
+  .priority-badge-high {
+    @apply bg-priority-high-bg text-priority-high-text;
+  }
+
+  .priority-badge-medium {
+    @apply bg-priority-medium-bg text-priority-medium-text;
+  }
+
+  .priority-badge-low {
+    @apply bg-priority-low-bg text-priority-low-text;
+  }
+
+  /* -------------------------------------------------------------------------
+     SECTION BADGE
+     ------------------------------------------------------------------------- */
+  .section-badge {
+    @apply inline-flex items-center gap-1.5 px-2 py-1 rounded-md text-xs font-medium;
+  }
+
+  .section-badge-marketing {
+    @apply bg-section-marketing-bg text-section-marketing-DEFAULT;
+  }
+
+  .section-badge-sales {
+    @apply bg-section-sales-bg text-section-sales-DEFAULT;
+  }
+
+  .section-badge-operations {
+    @apply bg-section-operations-bg text-section-operations-DEFAULT;
+  }
+
+  .section-badge-management {
+    @apply bg-section-management-bg text-section-management-DEFAULT;
+  }
+
+  .section-badge-resources {
+    @apply bg-section-resources-bg text-section-resources-DEFAULT;
+  }
+
+  .section-badge-tracking {
+    @apply bg-section-tracking-bg text-section-tracking-DEFAULT;
+  }
+
+  /* -------------------------------------------------------------------------
+     STATUS BADGE
+     ------------------------------------------------------------------------- */
+  .status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .status-badge-success {
+    @apply bg-status-success-bg text-status-success;
+  }
+
+  .status-badge-warning {
+    @apply bg-status-warning-bg text-status-warning;
+  }
+
+  .status-badge-danger {
+    @apply bg-status-danger-bg text-status-danger;
+  }
+
+  .status-badge-info {
+    @apply bg-status-info-bg text-status-info;
+  }
+
+  /* -------------------------------------------------------------------------
+     TASK ITEM
+     ------------------------------------------------------------------------- */
+  .task-item {
+    @apply flex items-start gap-3 p-3 rounded-lg border-l-4 border-l-transparent;
+    @apply hover:bg-surface-hover transition-all duration-200;
+  }
+
+  .task-item-completed {
+    @apply opacity-60;
+  }
+
+  .task-item-completed .task-title {
+    @apply line-through;
+  }
+
+  .task-item-overdue {
+    @apply border-l-status-danger bg-status-danger-bg/30;
+  }
+
+  .task-item-due-soon {
+    @apply border-l-status-warning;
+  }
+
+  /* -------------------------------------------------------------------------
+     TASK GROUP
+     ------------------------------------------------------------------------- */
+  .task-group {
+    @apply border border-border rounded-lg overflow-hidden;
+  }
+
+  .task-group-header {
+    @apply flex items-center justify-between p-3 bg-muted/50;
+    @apply border-b border-border;
+  }
+
+  .task-group-title {
+    @apply font-semibold text-sm;
+  }
+
+  .task-group-meta {
+    @apply text-xs text-muted-foreground;
+  }
+
+  .task-group-body {
+    @apply divide-y divide-border;
+  }
+
+  /* -------------------------------------------------------------------------
+     NAV ITEM (Sidebar)
+     ------------------------------------------------------------------------- */
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2 rounded-lg;
+    @apply text-sidebar-foreground text-sm font-medium;
+    @apply hover:bg-sidebar-hover hover:text-foreground;
+    @apply transition-all duration-150;
+  }
+
+  .nav-item-active {
+    @apply bg-sidebar-active text-sidebar-active-foreground;
+  }
+
+  .nav-item-active:hover {
+    @apply bg-sidebar-active/90;
+  }
+
+  /* -------------------------------------------------------------------------
+     SIDEBAR
+     ------------------------------------------------------------------------- */
+  .sidebar {
+    @apply fixed left-0 top-0 h-screen bg-sidebar border-r border-sidebar-border;
+    @apply flex flex-col z-sidebar;
+    width: var(--sidebar-width);
+  }
+
+  .sidebar-collapsed {
+    width: var(--sidebar-collapsed-width);
+  }
+
+  .sidebar-brand {
+    @apply flex items-center gap-3 px-4 py-4 border-b border-sidebar-border;
+  }
+
+  .sidebar-nav {
+    @apply flex-1 overflow-y-auto py-4 px-3 space-y-1;
+  }
+
+  .sidebar-footer {
+    @apply border-t border-sidebar-border p-3;
+  }
+
+  /* -------------------------------------------------------------------------
+     HEADER
+     ------------------------------------------------------------------------- */
+  .header {
+    @apply fixed top-0 right-0 h-header bg-card border-b border-border;
+    @apply flex items-center justify-between px-6 z-header;
+    left: var(--sidebar-width);
+  }
+
+  .header-sidebar-collapsed {
+    left: var(--sidebar-collapsed-width);
+  }
+
+  /* -------------------------------------------------------------------------
+     MAIN CONTENT
+     ------------------------------------------------------------------------- */
+  .main-content {
+    @apply min-h-screen pt-header;
+    margin-left: var(--sidebar-width);
+  }
+
+  .main-content-sidebar-collapsed {
+    margin-left: var(--sidebar-collapsed-width);
+  }
+
+  .content-wrapper {
+    @apply p-6 max-w-content mx-auto;
+  }
+
+  /* -------------------------------------------------------------------------
+     PAGE HEADER
+     ------------------------------------------------------------------------- */
+  .page-header {
+    @apply mb-6;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold flex items-center gap-3;
+  }
+
+  .page-description {
+    @apply text-muted-foreground mt-1;
+  }
+
+  /* -------------------------------------------------------------------------
+     TABS
+     ------------------------------------------------------------------------- */
+  .tabs {
+    @apply flex border-b border-border;
+  }
+
+  .tab-item {
+    @apply px-4 py-2.5 text-sm font-medium text-muted-foreground;
+    @apply border-b-2 border-transparent -mb-px;
+    @apply hover:text-foreground transition-colors duration-200;
+  }
+
+  .tab-item-active {
+    @apply text-primary border-primary;
+  }
+
+  /* -------------------------------------------------------------------------
+     EMPTY STATE
+     ------------------------------------------------------------------------- */
+  .empty-state {
+    @apply flex flex-col items-center justify-center py-12 text-center;
+  }
+
+  .empty-state-icon {
+    @apply w-12 h-12 text-muted-foreground/50 mb-4;
+  }
+
+  .empty-state-title {
+    @apply text-lg font-medium text-foreground;
+  }
+
+  .empty-state-description {
+    @apply text-sm text-muted-foreground max-w-sm mt-1;
+  }
+
+  /* -------------------------------------------------------------------------
+     SKELETON
+     ------------------------------------------------------------------------- */
+  .skeleton {
+    @apply bg-muted rounded animate-pulse;
+  }
+
+  .skeleton-shimmer {
+    @apply bg-gradient-to-r from-muted via-muted/50 to-muted;
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+
+  /* -------------------------------------------------------------------------
+     CHECKBOX (Custom)
+     ------------------------------------------------------------------------- */
+  .checkbox-custom {
+    @apply w-5 h-5 rounded border-2 border-border;
+    @apply flex items-center justify-center;
+    @apply transition-all duration-150 cursor-pointer;
+  }
+
+  .checkbox-custom:hover {
+    @apply border-primary;
+  }
+
+  .checkbox-custom-checked {
+    @apply bg-primary border-primary;
+  }
+
+  .checkbox-custom-checked svg {
+    @apply text-primary-foreground animate-check;
+  }
+
+  /* -------------------------------------------------------------------------
+     DUE DATE BADGE
+     ------------------------------------------------------------------------- */
+  .due-date-badge {
+    @apply inline-flex items-center gap-1 text-xs text-muted-foreground;
+  }
+
+  .due-date-badge-overdue {
+    @apply text-status-danger font-medium;
+  }
+
+  .due-date-badge-soon {
+    @apply text-status-warning font-medium;
+  }
+
+  /* -------------------------------------------------------------------------
+     SECTION PROGRESS ROW
+     ------------------------------------------------------------------------- */
+  .section-progress-row {
+    @apply flex items-center gap-4 p-3 rounded-lg cursor-pointer;
+    @apply hover:bg-muted/50 transition-colors duration-200;
+  }
+
+  .section-progress-icon {
+    @apply w-8 h-8 rounded-lg flex items-center justify-center text-base;
+  }
+
+  .section-progress-info {
+    @apply flex-1 min-w-0;
+  }
+
+  .section-progress-title {
+    @apply font-medium text-sm;
+  }
+
+  .section-progress-bar {
+    @apply mt-1.5;
+  }
+
+  .section-progress-percent {
+    @apply text-sm font-semibold w-12 text-right;
+  }
+}
+
+/* ============================================================================
+   UTILITY CLASSES
+   ============================================================================ */
+
+@layer utilities {
+  /* ----- Flexbox ----- */
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+
+  .flex-between {
+    @apply flex items-center justify-between;
+  }
+
+  /* ----- Text ----- */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .truncate-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* ----- Scrollbar ----- */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ----- Focus ----- */
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+
+  /* ----- Transition presets ----- */
+  .transition-fast {
+    @apply transition-all duration-150 ease-out;
+  }
+
+  .transition-normal {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  .transition-slow {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* ----- Glass effect ----- */
+  .glass {
+    @apply bg-background/80 backdrop-blur-md;
+  }
+
+  /* ----- Interactive ----- */
+  .interactive {
+    @apply cursor-pointer transition-all duration-200;
+  }
+
+  .interactive:hover {
+    @apply opacity-80;
+  }
+
+  .interactive:active {
+    @apply scale-[0.98];
+  }
+}
+
+/* ============================================================================
+   RESPONSIVE
+   ============================================================================ */
+
+@media (max-width: 768px) {
+  :root {
+    --sidebar-width: 100%;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .header {
+    left: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .content-wrapper {
+    @apply px-4;
+  }
+}
+
+/* ============================================================================
+   PRINT STYLES
+   ============================================================================ */
+
+@media print {
+  .sidebar,
+  .header,
+  .no-print {
+    display: none !important;
+  }
+
+  .main-content {
+    margin-left: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .card {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}
+
+/* ============================================================================
+   ACCESSIBILITY
+   ============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ============================================================================
+   END
+   ============================================================================ */
