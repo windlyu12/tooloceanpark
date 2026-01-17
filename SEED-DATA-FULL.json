@@ -1,0 +1,858 @@
+{
+  "metadata": {
+    "version": "2.0-FULL",
+    "updated": "2026-01-17",
+    "description": "Seed data for Newhomes Ocean Park Dashboard - FULL VERSION"
+  },
+
+  "users": [
+    {
+      "id": "user_001",
+      "email": "huanglu@newhomes.vn",
+      "name": "Huang Lu",
+      "role": "admin",
+      "avatar": null
+    }
+  ],
+
+  "sections": [
+    {
+      "id": "sec_001",
+      "slug": "marketing",
+      "title": "Marketing",
+      "icon": "📣",
+      "description": "Tìm khách: Ads, SEO, Content, Zalo OA",
+      "color": "#3B82F6",
+      "order": 1
+    },
+    {
+      "id": "sec_002",
+      "slug": "sales",
+      "title": "Sales",
+      "icon": "💼",
+      "description": "Quy trình bán hàng, SaleKit, Scripts",
+      "color": "#22C55E",
+      "order": 2
+    },
+    {
+      "id": "sec_003",
+      "slug": "operations",
+      "title": "Operations",
+      "icon": "⚙️",
+      "description": "Quy trình thi công, timeline, handover",
+      "color": "#F97316",
+      "order": 3
+    },
+    {
+      "id": "sec_004",
+      "slug": "management",
+      "title": "Management",
+      "icon": "📋",
+      "description": "Nhân sự, tổ chức, recruitment",
+      "color": "#A855F7",
+      "order": 4
+    },
+    {
+      "id": "sec_005",
+      "slug": "resources",
+      "title": "Resources",
+      "icon": "📚",
+      "description": "Tài liệu, research, references",
+      "color": "#06B6D4",
+      "order": 5
+    },
+    {
+      "id": "sec_006",
+      "slug": "tracking",
+      "title": "Tracking",
+      "icon": "✅",
+      "description": "Master checklist, timeline, milestones",
+      "color": "#EC4899",
+      "order": 6
+    }
+  ],
+
+  "task_groups": [
+    {
+      "id": "grp_001",
+      "section_id": "sec_001",
+      "name": "Setup",
+      "phase": "Phase 1",
+      "start_date": "2026-01-17",
+      "end_date": "2026-01-18",
+      "order": 1
+    },
+    {
+      "id": "grp_002",
+      "section_id": "sec_001",
+      "name": "Website",
+      "phase": "Phase 2",
+      "start_date": "2026-01-19",
+      "end_date": "2026-01-21",
+      "order": 2
+    },
+    {
+      "id": "grp_003",
+      "section_id": "sec_001",
+      "name": "Zalo OA",
+      "phase": "Phase 2",
+      "start_date": "2026-01-22",
+      "end_date": "2026-01-23",
+      "order": 3
+    },
+    {
+      "id": "grp_004",
+      "section_id": "sec_001",
+      "name": "SEO",
+      "phase": "Phase 2",
+      "start_date": "2026-01-24",
+      "end_date": "2026-01-26",
+      "order": 4
+    },
+    {
+      "id": "grp_005",
+      "section_id": "sec_002",
+      "name": "SaleKit",
+      "phase": "Phase 3",
+      "start_date": "2026-01-27",
+      "end_date": "2026-01-29",
+      "order": 1
+    },
+    {
+      "id": "grp_006",
+      "section_id": "sec_002",
+      "name": "Scripts",
+      "phase": "Phase 3",
+      "start_date": "2026-01-30",
+      "end_date": "2026-01-31",
+      "order": 2
+    },
+    {
+      "id": "grp_007",
+      "section_id": "sec_002",
+      "name": "Training",
+      "phase": "Phase 3",
+      "start_date": "2026-02-01",
+      "end_date": "2026-02-03",
+      "order": 3
+    },
+    {
+      "id": "grp_008",
+      "section_id": "sec_003",
+      "name": "Tech Setup",
+      "phase": "Phase 1",
+      "start_date": "2026-01-17",
+      "end_date": "2026-01-18",
+      "order": 1
+    },
+    {
+      "id": "grp_009",
+      "section_id": "sec_003",
+      "name": "Process Docs",
+      "phase": "Phase 4",
+      "start_date": "2026-02-04",
+      "end_date": "2026-02-05",
+      "order": 2
+    },
+    {
+      "id": "grp_010",
+      "section_id": "sec_004",
+      "name": "Structure",
+      "phase": "Phase 4",
+      "start_date": "2026-02-04",
+      "end_date": "2026-02-05",
+      "order": 1
+    },
+    {
+      "id": "grp_011",
+      "section_id": "sec_004",
+      "name": "Recruitment",
+      "phase": "Phase 4",
+      "start_date": "2026-02-06",
+      "end_date": "2026-02-10",
+      "order": 2
+    },
+    {
+      "id": "grp_012",
+      "section_id": "sec_006",
+      "name": "Phase 1",
+      "phase": "Phase 1",
+      "start_date": "2026-01-17",
+      "end_date": "2026-01-18",
+      "order": 1
+    },
+    {
+      "id": "grp_013",
+      "section_id": "sec_006",
+      "name": "Phase 2",
+      "phase": "Phase 2",
+      "start_date": "2026-01-19",
+      "end_date": "2026-01-26",
+      "order": 2
+    },
+    {
+      "id": "grp_014",
+      "section_id": "sec_006",
+      "name": "Phase 3",
+      "phase": "Phase 3",
+      "start_date": "2026-01-27",
+      "end_date": "2026-02-03",
+      "order": 3
+    },
+    {
+      "id": "grp_015",
+      "section_id": "sec_006",
+      "name": "Phase 4",
+      "phase": "Phase 4",
+      "start_date": "2026-02-04",
+      "end_date": "2026-02-10",
+      "order": 4
+    }
+  ],
+
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "Setup GitHub repo structure",
+      "description": "Tạo repo, folder structure cho project",
+      "section_id": "sec_001",
+      "group_id": "grp_001",
+      "phase": "Phase 1",
+      "priority": "high",
+      "due_date": "2026-01-17",
+      "is_completed": true
+    },
+    {
+      "id": "task_002",
+      "title": "Define design tokens (colors, fonts)",
+      "description": "Warm Luxury Minimal style",
+      "section_id": "sec_001",
+      "group_id": "grp_001",
+      "phase": "Phase 1",
+      "priority": "high",
+      "due_date": "2026-01-17",
+      "is_completed": true
+    },
+    {
+      "id": "task_003",
+      "title": "Setup Supabase project",
+      "description": "Database, Auth, API",
+      "section_id": "sec_003",
+      "group_id": "grp_008",
+      "phase": "Phase 1",
+      "priority": "high",
+      "due_date": "2026-01-17",
+      "is_completed": false
+    },
+    {
+      "id": "task_004",
+      "title": "Setup Vercel deployment",
+      "description": "CI/CD pipeline",
+      "section_id": "sec_003",
+      "group_id": "grp_008",
+      "phase": "Phase 1",
+      "priority": "medium",
+      "due_date": "2026-01-18",
+      "is_completed": false
+    },
+    {
+      "id": "task_005",
+      "title": "Audit website hiện tại",
+      "description": "Check mobile, CTA, SEO",
+      "section_id": "sec_001",
+      "group_id": "grp_002",
+      "phase": "Phase 2",
+      "priority": "high",
+      "due_date": "2026-01-19",
+      "is_completed": false
+    },
+    {
+      "id": "task_006",
+      "title": "Fix mobile responsive",
+      "description": "Bảng giá, navigation",
+      "section_id": "sec_001",
+      "group_id": "grp_002",
+      "phase": "Phase 2",
+      "priority": "high",
+      "due_date": "2026-01-20",
+      "is_completed": false
+    },
+    {
+      "id": "task_007",
+      "title": "Add CTA buttons → Zalo",
+      "description": "Mọi trang đều có CTA",
+      "section_id": "sec_001",
+      "group_id": "grp_002",
+      "phase": "Phase 2",
+      "priority": "high",
+      "due_date": "2026-01-20",
+      "is_completed": false
+    },
+    {
+      "id": "task_008",
+      "title": "Add trust signals",
+      "description": "Logos đối tác, số liệu 1000+",
+      "section_id": "sec_001",
+      "group_id": "grp_002",
+      "phase": "Phase 2",
+      "priority": "medium",
+      "due_date": "2026-01-21",
+      "is_completed": false
+    },
+    {
+      "id": "task_009",
+      "title": "Setup Zalo OA menu",
+      "description": "4 menu items",
+      "section_id": "sec_001",
+      "group_id": "grp_003",
+      "phase": "Phase 2",
+      "priority": "high",
+      "due_date": "2026-01-22",
+      "is_completed": false
+    },
+    {
+      "id": "task_010",
+      "title": "Setup auto-reply messages",
+      "description": "Welcome, ngoài giờ, đêm",
+      "section_id": "sec_001",
+      "group_id": "grp_003",
+      "phase": "Phase 2",
+      "priority": "high",
+      "due_date": "2026-01-22",
+      "is_completed": false
+    },
+    {
+      "id": "task_011",
+      "title": "Create Zalo tags system",
+      "description": "1PN, 2PN, 3PN, Hot, Warm, Cold",
+      "section_id": "sec_001",
+      "group_id": "grp_003",
+      "phase": "Phase 2",
+      "priority": "medium",
+      "due_date": "2026-01-23",
+      "is_completed": false
+    },
+    {
+      "id": "task_012",
+      "title": "Research keywords",
+      "description": "Long-tail cho nội thất Vinhomes",
+      "section_id": "sec_001",
+      "group_id": "grp_004",
+      "phase": "Phase 2",
+      "priority": "medium",
+      "due_date": "2026-01-24",
+      "is_completed": false
+    },
+    {
+      "id": "task_013",
+      "title": "Create content calendar",
+      "description": "90 bài / 3 tháng",
+      "section_id": "sec_001",
+      "group_id": "grp_004",
+      "phase": "Phase 2",
+      "priority": "medium",
+      "due_date": "2026-01-25",
+      "is_completed": false
+    },
+    {
+      "id": "task_014",
+      "title": "Write SEO briefs",
+      "description": "Template cho writer",
+      "section_id": "sec_001",
+      "group_id": "grp_004",
+      "phase": "Phase 2",
+      "priority": "medium",
+      "due_date": "2026-01-26",
+      "is_completed": false
+    },
+    {
+      "id": "task_015",
+      "title": "Design SaleKit 21 trang",
+      "description": "Canva, Warm Luxury Minimal",
+      "section_id": "sec_002",
+      "group_id": "grp_005",
+      "phase": "Phase 3",
+      "priority": "high",
+      "due_date": "2026-01-29",
+      "is_completed": false
+    },
+    {
+      "id": "task_016",
+      "title": "Write scripts telesale",
+      "description": "2PN, 3PN, 1PN",
+      "section_id": "sec_002",
+      "group_id": "grp_006",
+      "phase": "Phase 3",
+      "priority": "high",
+      "due_date": "2026-01-30",
+      "is_completed": false
+    },
+    {
+      "id": "task_017",
+      "title": "Write Zalo templates",
+      "description": "Sequence 5 tin 2PN, 4 tin 3PN",
+      "section_id": "sec_002",
+      "group_id": "grp_006",
+      "phase": "Phase 3",
+      "priority": "high",
+      "due_date": "2026-01-31",
+      "is_completed": false
+    },
+    {
+      "id": "task_018",
+      "title": "Create training materials",
+      "description": "Slides, quiz, checklist",
+      "section_id": "sec_002",
+      "group_id": "grp_007",
+      "phase": "Phase 3",
+      "priority": "medium",
+      "due_date": "2026-02-02",
+      "is_completed": false
+    },
+    {
+      "id": "task_019",
+      "title": "Training team",
+      "description": "Roleplay, practice",
+      "section_id": "sec_002",
+      "group_id": "grp_007",
+      "phase": "Phase 3",
+      "priority": "medium",
+      "due_date": "2026-02-03",
+      "is_completed": false
+    },
+    {
+      "id": "task_020",
+      "title": "Document quy trình 8 bước",
+      "description": "Từ ký HĐ đến bàn giao",
+      "section_id": "sec_003",
+      "group_id": "grp_009",
+      "phase": "Phase 4",
+      "priority": "medium",
+      "due_date": "2026-02-05",
+      "is_completed": false
+    },
+    {
+      "id": "task_021",
+      "title": "Xác định org chart",
+      "description": "Cơ cấu team Ocean Park",
+      "section_id": "sec_004",
+      "group_id": "grp_010",
+      "phase": "Phase 4",
+      "priority": "medium",
+      "due_date": "2026-02-05",
+      "is_completed": false
+    },
+    {
+      "id": "task_022",
+      "title": "Viết JD Supervisor",
+      "description": "Yêu cầu, trách nhiệm, lương",
+      "section_id": "sec_004",
+      "group_id": "grp_011",
+      "phase": "Phase 4",
+      "priority": "medium",
+      "due_date": "2026-02-07",
+      "is_completed": false
+    },
+    {
+      "id": "task_023",
+      "title": "Viết JD Sales",
+      "description": "Yêu cầu, KPIs, commission",
+      "section_id": "sec_004",
+      "group_id": "grp_011",
+      "phase": "Phase 4",
+      "priority": "medium",
+      "due_date": "2026-02-08",
+      "is_completed": false
+    },
+    {
+      "id": "task_024",
+      "title": "Final review all materials",
+      "description": "Check mọi thứ trước deadline",
+      "section_id": "sec_006",
+      "group_id": "grp_015",
+      "phase": "Phase 4",
+      "priority": "high",
+      "due_date": "2026-02-09",
+      "is_completed": false
+    },
+    {
+      "id": "task_025",
+      "title": "Go live checklist",
+      "description": "Đảm bảo sẵn sàng",
+      "section_id": "sec_006",
+      "group_id": "grp_015",
+      "phase": "Phase 4",
+      "priority": "high",
+      "due_date": "2026-02-10",
+      "is_completed": false
+    }
+  ],
+
+  "kpis": [
+    {
+      "id": "kpi_001",
+      "section_id": "sec_001",
+      "metric": "Reach/tuần",
+      "target": "500-1000",
+      "actual": null,
+      "unit": "người",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_002",
+      "section_id": "sec_001",
+      "metric": "Leads/tuần",
+      "target": "50-100",
+      "actual": null,
+      "unit": "tin nhắn",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_003",
+      "section_id": "sec_001",
+      "metric": "CPL",
+      "target": "< 500k",
+      "actual": null,
+      "unit": "VND",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_004",
+      "section_id": "sec_001",
+      "metric": "Response time",
+      "target": "< 15 phút",
+      "actual": null,
+      "unit": "phút",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_005",
+      "section_id": "sec_002",
+      "metric": "Lead → Consult",
+      "target": "> 60%",
+      "actual": null,
+      "unit": "%",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_006",
+      "section_id": "sec_002",
+      "metric": "Consult → Quote",
+      "target": "> 40%",
+      "actual": null,
+      "unit": "%",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_007",
+      "section_id": "sec_002",
+      "metric": "Quote → Close",
+      "target": "> 20%",
+      "actual": null,
+      "unit": "%",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_008",
+      "section_id": "sec_003",
+      "metric": "On-time delivery",
+      "target": "> 95%",
+      "actual": null,
+      "unit": "%",
+      "status": "not_started"
+    },
+    {
+      "id": "kpi_009",
+      "section_id": "sec_003",
+      "metric": "Quality score",
+      "target": "> 4.5/5",
+      "actual": null,
+      "unit": "điểm",
+      "status": "not_started"
+    }
+  ],
+
+  "knowledge_categories": [
+    {
+      "id": "kc_001",
+      "slug": "customers",
+      "title": "Khách hàng",
+      "icon": "👤",
+      "description": "Chân dung, pain points, conversion",
+      "order": 1
+    },
+    {
+      "id": "kc_002",
+      "slug": "packages",
+      "title": "Packages & Giá",
+      "icon": "📦",
+      "description": "Bảng giá, vật liệu, cam kết",
+      "order": 2
+    },
+    {
+      "id": "kc_003",
+      "slug": "scripts",
+      "title": "Scripts & Templates",
+      "icon": "💬",
+      "description": "Telesale, Zalo, xử lý phản đối",
+      "order": 3
+    },
+    {
+      "id": "kc_004",
+      "slug": "training",
+      "title": "Training",
+      "icon": "📚",
+      "description": "Chương trình 2 tuần, quiz, roleplay",
+      "order": 4
+    },
+    {
+      "id": "kc_005",
+      "slug": "groups",
+      "title": "Group Seeding",
+      "icon": "👥",
+      "description": "Chiến thuật, post mẫu, rules",
+      "order": 5
+    },
+    {
+      "id": "kc_006",
+      "slug": "psychology",
+      "title": "Tâm lý học",
+      "icon": "🧠",
+      "description": "10 nguyên lý, checklist",
+      "order": 6
+    }
+  ],
+
+  "knowledge_articles": [
+    {
+      "id": "ka_001",
+      "category_id": "kc_001",
+      "title": "Tổng quan 3 segment",
+      "tags": ["segment", "overview"],
+      "is_copyable": false,
+      "order": 1
+    },
+    {
+      "id": "ka_002",
+      "category_id": "kc_001",
+      "title": "2PN Gia đình - Pain points",
+      "tags": ["2pn", "pain-point"],
+      "is_copyable": false,
+      "order": 2
+    },
+    {
+      "id": "ka_003",
+      "category_id": "kc_001",
+      "title": "3PN Cao cấp - Pain points",
+      "tags": ["3pn", "pain-point"],
+      "is_copyable": false,
+      "order": 3
+    },
+    {
+      "id": "ka_004",
+      "category_id": "kc_001",
+      "title": "1PN Đầu tư - Pain points",
+      "tags": ["1pn", "pain-point"],
+      "is_copyable": false,
+      "order": 4
+    },
+    {
+      "id": "ka_005",
+      "category_id": "kc_001",
+      "title": "Ma trận NÊN/KHÔNG NÊN nói",
+      "tags": ["matrix", "dos-donts"],
+      "is_copyable": true,
+      "order": 5
+    },
+    {
+      "id": "ka_006",
+      "category_id": "kc_002",
+      "title": "Bảng giá theo segment",
+      "tags": ["pricing", "packages"],
+      "is_copyable": true,
+      "order": 1
+    },
+    {
+      "id": "ka_007",
+      "category_id": "kc_002",
+      "title": "Chi tiết gói 2PN Gia đình",
+      "tags": ["2pn", "detail"],
+      "is_copyable": true,
+      "order": 2
+    },
+    {
+      "id": "ka_008",
+      "category_id": "kc_002",
+      "title": "Cam kết & Điều khoản thanh toán",
+      "tags": ["terms", "payment"],
+      "is_copyable": true,
+      "order": 3
+    },
+    {
+      "id": "ka_009",
+      "category_id": "kc_003",
+      "title": "Script Telesale 2PN",
+      "tags": ["telesale", "2pn", "script"],
+      "is_copyable": true,
+      "order": 1
+    },
+    {
+      "id": "ka_010",
+      "category_id": "kc_003",
+      "title": "Script Telesale 3PN",
+      "tags": ["telesale", "3pn", "script"],
+      "is_copyable": true,
+      "order": 2
+    },
+    {
+      "id": "ka_011",
+      "category_id": "kc_003",
+      "title": "Script Telesale 1PN",
+      "tags": ["telesale", "1pn", "script"],
+      "is_copyable": true,
+      "order": 3
+    },
+    {
+      "id": "ka_012",
+      "category_id": "kc_003",
+      "title": "Zalo Sequence 2PN (5 tin)",
+      "tags": ["zalo", "2pn", "sequence"],
+      "is_copyable": true,
+      "order": 4
+    },
+    {
+      "id": "ka_013",
+      "category_id": "kc_003",
+      "title": "Zalo Sequence 3PN (4 tin)",
+      "tags": ["zalo", "3pn", "sequence"],
+      "is_copyable": true,
+      "order": 5
+    },
+    {
+      "id": "ka_014",
+      "category_id": "kc_003",
+      "title": "Auto-reply messages",
+      "tags": ["zalo", "auto-reply"],
+      "is_copyable": true,
+      "order": 6
+    },
+    {
+      "id": "ka_015",
+      "category_id": "kc_003",
+      "title": "Xử lý phản đối",
+      "tags": ["objection", "handling"],
+      "is_copyable": true,
+      "order": 7
+    },
+    {
+      "id": "ka_016",
+      "category_id": "kc_004",
+      "title": "Timeline Training 2 tuần",
+      "tags": ["training", "timeline"],
+      "is_copyable": false,
+      "order": 1
+    },
+    {
+      "id": "ka_017",
+      "category_id": "kc_004",
+      "title": "Tuần 1: Kiến thức",
+      "tags": ["training", "week1"],
+      "is_copyable": false,
+      "order": 2
+    },
+    {
+      "id": "ka_018",
+      "category_id": "kc_004",
+      "title": "Tuần 2: Thực hành",
+      "tags": ["training", "week2"],
+      "is_copyable": false,
+      "order": 3
+    },
+    {
+      "id": "ka_019",
+      "category_id": "kc_004",
+      "title": "Quiz mẫu",
+      "tags": ["training", "quiz"],
+      "is_copyable": true,
+      "order": 4
+    },
+    {
+      "id": "ka_020",
+      "category_id": "kc_004",
+      "title": "Roleplay Scenarios",
+      "tags": ["training", "roleplay"],
+      "is_copyable": false,
+      "order": 5
+    },
+    {
+      "id": "ka_021",
+      "category_id": "kc_005",
+      "title": "Timeline 4 tuần seeding",
+      "tags": ["groups", "timeline"],
+      "is_copyable": false,
+      "order": 1
+    },
+    {
+      "id": "ka_022",
+      "category_id": "kc_005",
+      "title": "Post mẫu - Tips",
+      "tags": ["groups", "post", "tips"],
+      "is_copyable": true,
+      "order": 2
+    },
+    {
+      "id": "ka_023",
+      "category_id": "kc_005",
+      "title": "Post mẫu - Before/After",
+      "tags": ["groups", "post", "case-study"],
+      "is_copyable": true,
+      "order": 3
+    },
+    {
+      "id": "ka_024",
+      "category_id": "kc_005",
+      "title": "Comment mẫu",
+      "tags": ["groups", "comment"],
+      "is_copyable": true,
+      "order": 4
+    },
+    {
+      "id": "ka_025",
+      "category_id": "kc_006",
+      "title": "10 Nguyên lý tâm lý học",
+      "tags": ["psychology", "principles"],
+      "is_copyable": false,
+      "order": 1
+    },
+    {
+      "id": "ka_026",
+      "category_id": "kc_006",
+      "title": "Áp dụng theo segment",
+      "tags": ["psychology", "segment"],
+      "is_copyable": false,
+      "order": 2
+    },
+    {
+      "id": "ka_027",
+      "category_id": "kc_006",
+      "title": "Checklist trước tư vấn",
+      "tags": ["psychology", "checklist"],
+      "is_copyable": true,
+      "order": 3
+    }
+  ],
+
+  "settings": {
+    "project_name": "Newhomes Ocean Park",
+    "deadline": "2026-02-10",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "milestones": [
+      { "date": "2026-01-17", "label": "Kick-off dự án" },
+      { "date": "2026-01-26", "label": "Marketing ready" },
+      { "date": "2026-02-03", "label": "Sales ready" },
+      { "date": "2026-02-10", "label": "All systems go" },
+      { "date": "2026-02-21", "label": "Restart Ads" },
+      { "date": "2026-03-01", "label": "Grand Opening" }
+    ]
+  }
+}
